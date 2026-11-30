@@ -1,0 +1,64 @@
+{
+  "operator_id": "chr_0036_jsspsi",
+  "level": 90,
+  "promotion": 4,
+  "potential": 2,
+  "skills": {
+    "basic": 9,
+    "battle": 12,
+    "ultimate": 11,
+    "combo": 10
+  },
+  "talents": {
+    "0": 2,
+    "1": 2
+  },
+  "attribute_nodes": [
+    "chr_0036_jsspsi_1",
+    "chr_0036_jsspsi_3",
+    "chr_0036_jsspsi_5",
+    "chr_0036_jsspsi_7"
+  ],
+  "gear": {
+    "kit1": "item_equip_t4_suit_atk02_edc_06",
+    "kit2": "item_equip_t4_parts_wuling01_edc_03",
+    "armor": "item_equip_t4_suit_atk02_body_05",
+    "gloves": "item_equip_t4_suit_atk02_hand_03"
+  },
+  "gear_artificing": {
+    "kit1": [
+      3,
+      3,
+      3
+    ],
+    "kit2": [
+      3,
+      3
+    ],
+    "armor": [
+      3,
+      3,
+      3
+    ],
+    "gloves": [
+      3,
+      3,
+      3
+    ]
+  },
+  "weapon_id": "wpn_claym_0018",
+  "weapon_level": 90,
+  "weapon_potential": 0,
+  "weapon_breakthrough": 4,
+  "essence": [
+    9,
+    9,
+    4
+  ],
+  "title": "",
+  "notes": "",
+  "team": [],
+  "team_loadouts": {},
+  "accent": "element",
+  "template": "panorama"
+}

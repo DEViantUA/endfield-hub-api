@@ -1,0 +1,8 @@
+{
+  "schema": "endfield.cards.v1",
+  "offset": 0,
+  "next_offset": null,
+  "hide_nickname": true,
+  "hide_uid": true,
+  "ttl": 60
+}

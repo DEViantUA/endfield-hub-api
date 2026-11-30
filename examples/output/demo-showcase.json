@@ -1,0 +1,96 @@
+{
+  "schema": "endfield.enka.v1",
+  "source": "enka",
+  "source_url": "https://enka.network/ef/1000000000/",
+  "profile": {
+    "uid": "1000000000",
+    "nickname": "SDK Demo",
+    "region": "asia",
+    "level": null,
+    "world_level": null
+  },
+  "operators": [
+    {
+      "operator": {
+        "id": "chr_0036_jsspsi",
+        "name": {
+          "en": "Si",
+          "ja": "スー"
+        },
+        "icon": "/static/endfield/art/operators/si/portrait.webp",
+        "rarity": 6,
+        "element": "cryo"
+      },
+      "level": 90,
+      "potential": 0,
+      "build": {
+        "operator_id": "chr_0036_jsspsi",
+        "level": 90,
+        "promotion": 4,
+        "potential": 0,
+        "skills": {},
+        "talents": {},
+        "attribute_nodes": [],
+        "gear": {},
+        "gear_artificing": {},
+        "title": "",
+        "notes": "",
+        "team": [],
+        "team_loadouts": {},
+        "accent": "element",
+        "template": "talos"
+      },
+      "missing": []
+    },
+    {
+      "operator": {
+        "id": "chr_0017_yvonne",
+        "name": {
+          "en": "Yvonne",
+          "ja": "イヴォンヌ"
+        },
+        "icon": "/static/endfield/art/operators/yvonne/portrait.webp",
+        "rarity": 6,
+        "element": "cryo"
+      },
+      "level": 80,
+      "potential": 0,
+      "build": {
+        "operator_id": "chr_0017_yvonne",
+        "level": 80,
+        "promotion": 3,
+        "potential": 0,
+        "skills": {},
+        "talents": {},
+        "attribute_nodes": [],
+        "gear": {},
+        "gear_artificing": {},
+        "title": "",
+        "notes": "",
+        "team": [],
+        "team_loadouts": {},
+        "accent": "element",
+        "template": "talos"
+      },
+      "missing": []
+    },
+    {
+      "operator": {
+        "id": "chr_0004_pelica",
+        "name": {
+          "en": "Perlica",
+          "ja": "ペリカ"
+        },
+        "icon": "/static/endfield/art/operators/perlica/portrait.webp",
+        "rarity": 5,
+        "element": "electric"
+      },
+      "level": 35,
+      "potential": 0,
+      "build": null,
+      "missing": []
+    }
+  ],
+  "unavailable_operators": 0,
+  "ttl": 60
+}

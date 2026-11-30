@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endfield-hub-api"
+version = "0.3.2"
+description = "Async Endfield Hub client with offline website Canvas rendering"
+readme = "README.pypi.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+requires-python = ">=3.10"
+dependencies = ["Pillow>=11.3", "httpx>=0.28,<1", "playwright>=1.52,<2"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://wuwahub.onrender.com/endfield/home"
+Documentation = "https://github.com/DEViantUA/endfield-hub-api/blob/main/docs/API.md"
+Repository = "https://github.com/DEViantUA/endfield-hub-api"
+"HTTP API" = "https://wuwahub.onrender.com/endfield/api"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+endfield_hub_api = ["py.typed"]
+"endfield_hub_api._offline" = ["data/*.json", "card_assets.json", "web/*.mjs", "art/*.webp", "art/panorama/*.webp",
+                             "art/operators/*/*.webp", "art/weapons/*/*.webp", "art/source/*.webp"]
+
