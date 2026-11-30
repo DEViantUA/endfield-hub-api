@@ -1,4 +1,4 @@
-include .gitignore README.md README.pypi.md NOTICE.md LICENSE CHANGELOG.md
+include .gitignore README.md README.en.md README.pypi.md NOTICE.md LICENSE CHANGELOG.md
 include pyproject.toml test.py upload_pypi.py
 recursive-include docs *.md *.png
 recursive-include examples *.py *.json *.png *.txt *.md
